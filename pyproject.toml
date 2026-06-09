@@ -8,10 +8,10 @@ readme = "README.md"
 
 [tool.poetry.dependencies]
 python = "^3.12.2"
-pillow = "^10.3.0"
-python-dotenv = "^1.0.1"
-requests = "^2.32.3"
-python-telegram-bot = { version = "21.2", extras = ["job-queue"] }
+pillow = "^12.2.0"
+python-dotenv = "^1.2.2"
+requests = "^2.34.2"
+python-telegram-bot = {extras = ["job-queue"], version = "^22.7"}
 
 
 [build-system]

@@ -1,5 +1,5 @@
 # MemeBot
-Telegram Bot that uses the Pillow library to compute light image processing.
+Telegram Bot that uses the Pillow library to compute light image processing. Random anime pictures are fetched from the free Waifu.im API.
 
 ## How to use
 
@@ -18,7 +18,7 @@ Then, start the bot by running:
 ## Commands
 
 * **/lang**: change the bot's display language;
-* **/pic**: get a random anime picture;
+* **/pic**: get a random anime picture from Waifu.im;
 * **/ttbt**: generate a meme in the top text, bottom text format;
 * **/tt**: only use top text;
 * **/bt**: only use bottom text;
